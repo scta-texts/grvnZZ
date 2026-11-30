@@ -1,12 +1,15 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation-ancestors.schema.json",
     "generated_at": "2026-10-01T10:09:57Z",
     "model": "claude-opus-5-5",
     "prompt_version": "interpretation-ancestors-v1",
-    "source_commit": "45a3890",
+    "source_commit": "45a389000ba97d7a39af64d67c91c4055664d13b",
     "generation_method": "hierarchical",
-    "scope": "Ancestor nodes above the item level, per scta-projectfiles/grvnZZ.xml; only ancestors with at least one interpreted descendant are included"
+    "scope": "Ancestor nodes above the item level, per scta-projectfiles/grvnZZ.xml; only ancestors with at least one interpreted descendant are included",
+    "source_structure": "/scta-projectfiles/grvnZZ.xml",
+    "structure_commit": "b6c037557068c9f53de5379fcf78c590829ab262"
   },
   "gdr-l1prol": {
     "summary": "Gregory of Rimini's Prologue to Book I of the Sentences is a sustained, five-question inquiry into the epistemic status of theology. Q1 lays the epistemological foundation. The object of science is the total significate of a demonstrated conclusion (the complexe significabile), which is not an existing entity. In demonstrative knowledge, mental enunciation, cognition and assent are one act. Theological discourse is defined by Scripture: its principles are scriptural truths and its conclusions are whatever follows necessarily from them. Such discourse yields not scientia but, in believers, an acquired faith without evidence and without fear of the opposite. Gregory rejects the view that theology is a science subalternated to the knowledge of God and the blessed. Q2 shows that science, opinion and theological faith can concern the same object but cannot coexist as assents in one person, because faith requires inevidence and is fearless while opinion always involves fear. Theology as exegetical and argumentative skill is compatible with all of them. Q3 denies that a science is one numerically simple habit. Each conclusion has its own habit, distinct from the habits of its principles, and a demonstration is several causally linked acts. A total science is one only by unity of subaltern genus, through a shared subject-genus and shared proper first principles. On that basis all theological conclusions form one total theology, unified by attribution to God and by the canon of Scripture as first principles. Q4 rejects Scotus's account of a science's subject as what virtually contains all its truths, and builds a deflationary account of subjects and of the unity of total sciences. It concludes, with Giles of Rome, that God as God is the first subject of theology by attribution, but only contractedly, as glorifier, since no created cognition comprehends God. Q5 defines praxis as any operation in human power and practical cognition as complex enunciation formally directing action. Some partial theologies are therefore speculative and others practical, while total theology is practical because all of Scripture is ordered to charity. Across the five questions run a parsimonious, nominalist-leaning epistemology of acts and habits, a definition of theology grounded in Scripture, and sustained critique of Scotus and other contemporaries.",
@@ -39,7 +42,7 @@
       "critique of Scotus"
     ],
     "_metadata": {
-      "level": "prologus",
+      "level": "prologue",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "grvnZZ-d1e97",
@@ -52,7 +55,7 @@
       "model": "claude-opus-5-5",
       "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-01T10:09:57Z",
-      "source_commit": "45a3890",
+      "source_commit": "45a389000ba97d7a39af64d67c91c4055664d13b",
       "source_structure": "scta-projectfiles/grvnZZ.xml"
     }
   },
@@ -73,7 +76,7 @@
       "practical theology"
     ],
     "_metadata": {
-      "level": "liber",
+      "level": "book",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "gdr-l1prol"
@@ -83,7 +86,7 @@
       "model": "claude-opus-5-5",
       "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-01T10:09:57Z",
-      "source_commit": "45a3890",
+      "source_commit": "45a389000ba97d7a39af64d67c91c4055664d13b",
       "source_structure": "scta-projectfiles/grvnZZ.xml"
     }
   },
@@ -115,7 +118,7 @@
       "model": "claude-opus-5-5",
       "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-01T10:09:57Z",
-      "source_commit": "45a3890",
+      "source_commit": "45a389000ba97d7a39af64d67c91c4055664d13b",
       "source_structure": "scta-projectfiles/grvnZZ.xml"
     }
   }
